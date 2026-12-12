@@ -1,5 +1,5 @@
-let warningTime = 9 * 60 * 1000; 
-let logoutTime = 10 * 60 * 1000;
+let warningTime = 59 * 60 * 1000; 
+let logoutTime = 60 * 60 * 1000;
 
 let warningTimer;
 let logoutTimer;
